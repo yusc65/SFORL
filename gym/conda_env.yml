@@ -1,0 +1,25 @@
+name: dt_sfl_tt
+channels:
+- defaults
+- conda-forge
+dependencies:
+- python=3.7
+- pip
+- patchelf
+- scikit-learn
+- pip:
+    - -f https://download.pytorch.org/whl/torch_stable.html
+    - numpy<=1.17
+    - gym==0.18.0
+    - mujoco-py<2.2,>=2.1
+    - matplotlib==3.3.4
+    - torch==1.9.1+cu111
+    - typed-argument-parser
+    - git+https://github.com/Farama-Foundation/d4rl@f2a05c0d66722499bf8031b094d9af3aea7c372b#egg=d4rl
+    - scikit-image==0.17.2
+    - scikit-video==1.1.11
+    - gitpython
+    - wandb==0.9.1
+    - transformers==4.6.0
+    - Cython==0.29.33
+    - pandas==0.25.3

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+# (선택) *.pyo, *.pyd 도 포함하려면 아래 사용
+# *.py[cod]
+
+# venv & env files
+.venv/
+.env
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Artifacts / Logs
+logs/
+wandb/
+data/
+# gym 전용 산출물
+/gym/out/
+/gym/logs/   # logs/로 이미 커버되므로 보통 불필요(원하면 유지)
+
+# File extensions (확장자 전체 무시)
+*.log
+*.out
+*.err
+*.txt
+*.pkl
+# (선택) PyTorch/체크포인트 등
+*.pt
+*.pth
+*.ckpt
+# *.npz
+# *.h5
+# *.hdf5
+
+# CSV 무시 의도에 따라 둘 중 택1
+# 1) repo 전체 CSV 무시
+*.csv
+# 2) gym 폴더의 CSV만 무시
+# /gym/*.csv
+
+# (오타 수정) slurm 잡 스크립트를 무시하려면
+*.slum
